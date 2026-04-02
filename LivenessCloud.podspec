@@ -15,13 +15,13 @@ Pod::Spec.new do |spec|
   #  summary should be tweet-length, and the description more in depth.
   #
 
-  spec.name         = "LivenessPrivate"
+  spec.name         = "LivenessCloud"
   spec.version      = "1.1.4"
-  spec.summary      = "A short description of LivenessPrivate."
-  spec.homepage     = "https://github.com/stevienguyen1988/LivenessPrivate"
+  spec.summary      = "LivenessCloud SDK IOS."
+  spec.homepage     = "https://github.com/eidasvn/liveness-cloud"
   spec.author           = { 'My Name' => 'myemail@example.com' }
   spec.license      = "MIT"
-  spec.source          = { :git => 'https://github.com/stevienguyen1988/LivenessPrivate.git', :tag => spec.version.to_s }
+  spec.source          = { :git => 'https://github.com/eidasvn/liveness-cloud.git', :tag => spec.version.to_s }
   
   spec.platform = :ios
   spec.ios.deployment_target = "11.0"
