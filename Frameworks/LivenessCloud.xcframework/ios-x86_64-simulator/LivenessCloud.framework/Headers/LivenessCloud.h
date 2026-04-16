@@ -15,6 +15,6 @@ FOUNDATION_EXPORT const unsigned char LivenessCloudVersionString[];
 
 // In this header, you should import all the public headers of your framework using statements like #import <LivenessCloud/PublicHeader.h>
 
-//#import <LivenessCloud/LivenessValidator.h>
+#import <LivenessCloud/LivenessValidator.h>
 #import <LivenessCloud/ShaderTypes.h>
 #import <LivenessCloud/HistogramCalculator.h>

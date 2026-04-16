@@ -16,7 +16,7 @@ Pod::Spec.new do |spec|
   #
 
   spec.name         = "LivenessCloud"
-  spec.version      = "1.1.4"
+  spec.version      = "1.1.7"
   spec.summary      = "LivenessCloud SDK IOS."
   spec.homepage     = "https://github.com/eidasvn/liveness-cloud"
   spec.author           = { 'My Name' => 'myemail@example.com' }
@@ -24,15 +24,16 @@ Pod::Spec.new do |spec|
   spec.source          = { :git => 'https://github.com/eidasvn/liveness-cloud.git', :tag => spec.version.to_s }
   
   spec.platform = :ios
-  spec.ios.deployment_target = "11.0"
+  spec.ios.deployment_target = "13.0"
 
   spec.vendored_frameworks = [
     'Frameworks/LivenessCloud.xcframework',
   ]
 
-
+  spec.dependency 'SignManager', '~> 1.0.5'
+  spec.dependency 'CryptoSwift', '~> 1.8.2'
+  spec.dependency 'ObjectMapper', '~> 4.2'
   spec.dependency 'KeychainSwift', '24.0.0'
-  spec.swift_version = "5.0"
   spec.pod_target_xcconfig = {
     'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'arm64'
   }
